@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maharana Tantra | Masajes a Domicilio en Puerto Vallarta</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0b080a',
+            surface: '#140e12',
+            burgundy: '#4a1222',
+            burgundyLight: '#6b1c32',
+            champagne: '#d4b483',
+            champagneLight: '#e8d2ae',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Montserrat', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0b080a;
+      color: #f3ede6;
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #e8d2ae 0%, #d4b483 50%, #a8834f 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #d4b483 0%, #b58d53 100%);
+      color: #0b080a;
+    }
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #e8d2ae 0%, #d4b483 100%);
+    }
+    .card-luxury {
+      background: linear-gradient(180deg, rgba(28, 16, 22, 0.92) 0%, rgba(15, 10, 13, 0.96) 100%);
+      border: 1px solid rgba(212, 180, 131, 0.22);
+    }
+    .card-luxury:hover {
+      border-color: rgba(212, 180, 131, 0.6);
+      box-shadow: 0 12px 35px -10px rgba(107, 28, 50, 0.5);
+    }
+    .modal-backdrop {
+      background: rgba(5, 3, 5, 0.88);
+      backdrop-filter: blur(8px);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-burgundyLight selection:text-champagneLight">
+
+  <!-- Barra de navegación -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-obsidian/85 backdrop-blur-md border-b border-champagne/15">
+    <div class="max-w-6xl mx-auto px-5 h-20 flex items-center justify-between">
+      <a href="#inicio" class="font-serif text-2xl sm:text-3xl font-semibold tracking-wider gold-gradient">
+        Maharana Tantra
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.2em] text-champagneLight/80">
+        <a href="#terapeutas" class="hover:text-champagne transition">Terapeutas</a>
+        <a href="#experiencias" class="hover:text-champagne transition">Experiencias</a>
+        <a href="#contacto" class="hover:text-champagne transition">Contacto</a>
+        <a href="#reservar" class="btn-gold px-5 py-2.5 rounded-full font-semibold tracking-widest transition">
+          Reservar
+        </a>
+      </nav>
+      <a href="#reservar" class="md:hidden btn-gold px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-widest">
+        Reservar
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="relative pt-36 pb-24 sm:pt-44 sm:pb-32 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(107,28,50,0.42),_transparent_65%)] pointer-events-none"></div>
+    <div class="relative max-w-4xl mx-auto px-5 text-center">
+      <p class="text-xs uppercase tracking-[0.35em] text-champagne mb-5">
+        Servicio Exclusivo a Domicilio · Puerto Vallarta
+      </p>
+      <h1 class="font-serif text-5xl sm:text-7xl font-semibold leading-[1.08] tracking-wide mb-6">
+        El arte de la <span class="italic gold-gradient">conexión</span> y el placer sensorial
+      </h1>
+      <p class="text-sm sm:text-base text-neutral-300 max-w-2xl mx-auto leading-relaxed mb-10 font-light">
+        Experiencias privadas de masaje tántrico y relajante en la comodidad e intimidad de tu espacio.
+        Elige terapeuta mujer, hombre o una sesión sincronizada a 4 manos.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#reservar" class="btn-gold w-full sm:w-auto px-8 py-4 rounded-full text-xs font-semibold uppercase tracking-[0.22em] transition shadow-lg shadow-burgundy/40">
+          Agendar cita privada
+        </a>
+        <a href="tel:3223273786" class="w-full sm:w-auto px-8 py-4 rounded-full border border-champagne/40 text-champagneLight text-xs uppercase tracking-[0.22em] hover:bg-burgundy/40 transition">
+          Llamar: 322 327 3786
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Terapeutas -->
+  <section id="terapeutas" class="py-20 sm:py-24 relative">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center mb-14">
+        <p class="text-xs uppercase tracking-[0.3em] text-champagne mb-3">Elige tu energía</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-semibold">Nuestros Terapeutas</h2>
+        <p class="text-sm text-neutral-400 mt-3 max-w-xl mx-auto">
+          Toca cualquiera de las tarjetas para ver fotos y elegir tu sesión ideal.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Mujer -->
+        <button
+          type="button"
+          onclick="openTherapistModal('mujer')"
+          class="card-luxury group text-center rounded-3xl p-9 transition duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne"
+        >
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full border border-champagne/40 bg-obsidian/80 flex items-center justify-center text-champagne text-2xl group-hover:scale-110 transition">
+            ♀
+          </div>
+          <h3 class="font-serif text-3xl text-white mb-3">Terapeuta Mujer</h3>
+          <p class="text-sm text-neutral-400 leading-relaxed font-light mb-6">
+            Suavidad, calidez y presencia intuitiva para una relajación profunda y envolvente.
+          </p>
+          <span class="inline-block text-[11px] uppercase tracking-[0.25em] text-champagne border-b border-champagne/40 pb-1 group-hover:border-champagne">
+            Ver galería y detalles
+          </span>
+        </button>
+
+        <!-- Hombre -->
+        <button
+          type="button"
+          onclick="openTherapistModal('hombre')"
+          class="card-luxury group text-center rounded-3xl p-9 transition duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne"
+        >
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full border border-champagne/40 bg-obsidian/80 flex items-center justify-center text-champagne text-2xl group-hover:scale-110 transition">
+            ♂
+          </div>
+          <h3 class="font-serif text-3xl text-white mb-3">Terapeuta Hombre</h3>
+          <p class="text-sm text-neutral-400 leading-relaxed font-light mb-6">
+            Firmeza armónica y contención energética ideal para liberar tensión física y mental.
+          </p>
+          <span class="inline-block text-[11px] uppercase tracking-[0.25em] text-champagne border-b border-champagne/40 pb-1 group-hover:border-champagne">
+            Ver galería y detalles
+          </span>
+        </button>
+
+        <!-- 4 Manos -->
+        <button
+          type="button"
+          onclick="openTherapistModal('cuatroManos')"
+          class="group text-center rounded-3xl p-9 transition duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne border border-champagne/50 bg-gradient-to-b from-burgundy/60 to-obsidian hover:border-champagne hover:shadow-xl hover:shadow-burgundy/50"
+        >
+          <div class="w-16 h-16 mx-auto mb-6 rounded-full border border-champagne/60 bg-burgundy/50 flex items-center justify-center text-champagneLight text-2xl group-hover:scale-110 transition">
+            ⚤
+          </div>
+          <h3 class="font-serif text-3xl gold-gradient mb-3">4 Manos</h3>
+          <p class="text-sm text-neutral-300 leading-relaxed font-light mb-6">
+            Mujer y hombre trabajando en sincronía simultánea. Nuestra experiencia más intensa.
+          </p>
+          <span class="inline-block text-[11px] uppercase tracking-[0.25em] text-champagneLight border-b border-champagne/60 pb-1 group-hover:border-champagneLight">
+            Ver ambos y detalles
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiencias -->
+  <section id="experiencias" class="py-20 bg-surface/60 border-y border-champagne/10">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center mb-14">
+        <p class="text-xs uppercase tracking-[0.3em] text-champagne mb-3">Carta de masajes</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-semibold">Experiencias a Domicilio</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <div class="card-luxury rounded-3xl p-8 flex flex-col">
+          <p class="text-[11px] uppercase tracking-[0.25em] text-champagne mb-3">60 / 90 min</p>
+          <h3 class="font-serif text-3xl mb-4">Masaje Relajante</h3>
+          <p class="text-sm text-neutral-300 leading-relaxed font-light flex-1">
+            Movimientos fluidos y envolventes con aceites tibios para disolver el estrés, relajar la musculatura y despertar calma profunda. desde $1000 a $3000
+          </p>
+        </div>
+
+        <div class="card-luxury rounded-3xl p-8 flex flex-col border-champagne/45">
+          <p class="text-[11px] uppercase tracking-[0.25em] text-champagne mb-3">60 / 90 / 120 min</p>
+          <h3 class="font-serif text-3xl gold-gradient mb-4">Masaje Tantra</h3>
+          <p class="text-sm text-neutral-300 leading-relaxed font-light flex-1">
+            Ritual sensorial y consciente enfocado en la respiración, la presencia y la expansión de la energía vital en todo el cuerpo. desde $1000 a $3500
+          </p>
+        </div>
+
+        <div class="card-luxury rounded-3xl p-8 flex flex-col">
+          <p class="text-[11px] uppercase tracking-[0.25em] text-champagne mb-3">60 / 90 min</p>
+          <h3 class="font-serif text-3xl mb-4">Experiencia 4 Manos</h3>
+          <p class="text-sm text-neutral-300 leading-relaxed font-light flex-1">
+            Dos terapeutas (mujer y hombre) en armonía perfecta para multiplicar las sensaciones y llevarte a un estado total de desconexión. desde $2000 a $6000
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de Reserva -->
+  <section id="reservar" class="py-20 sm:py-24">
+    <div class="max-w-3xl mx-auto px-5">
+      <div class="card-luxury rounded-3xl p-8 sm:p-12">
+        <div class="text-center mb-10">
+          <p class="text-xs uppercase tracking-[0.3em] text-champagne mb-3">Privado y discreto</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold">Reserva tu Sesión</h2>
+          <p class="text-sm text-neutral-400 mt-3">
+            Completa tus preferencias y envía el mensaje directo por WhatsApp a la línea que elijas.
+          </p>
+        </div>
+
+        <form id="bookingForm" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="service" class="block text-xs uppercase tracking-[0.2em] text-champagneLight mb-2">
+                Experiencia
+              </label>
+              <select
+                id="service"
+                class="w-full rounded-xl bg-obsidian border border-champagne/30 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-champagne"
+              >
+                <option value="Masaje Tantra">Masaje Tantra</option>
+                <option value="Masaje Relajante">Masaje Relajante</option>
+                <option value="Experiencia 4 Manos">Experiencia 4 Manos</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="therapist" class="block text-xs uppercase tracking-[0.2em] text-champagneLight mb-2">
+                Terapeuta
+              </label>
+              <select
+                id="therapist"
+                class="w-full rounded-xl bg-obsidian border border-champagne/30 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-champagne"
+              >
+                <option value="Terapeuta Mujer">Terapeuta Mujer</option>
+                <option value="Terapeuta Hombre">Terapeuta Hombre</option>
+                <option value="4 Manos (Mujer y Hombre)">4 Manos (Mujer y Hombre)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="dateTime" class="block text-xs uppercase tracking-[0.2em] text-champagneLight mb-2">
+                Fecha y hora aproximada
+              </label>
+              <input
+                id="dateTime"
+                type="text"
+                placeholder="Ej. Hoy a las 8:00 PM"
+                class="w-full rounded-xl bg-obsidian border border-champagne/30 px-4 py-3.5 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-champagne"
+              />
+            </div>
+
+            <div>
+              <label for="location" class="block text-xs uppercase tracking-[0.2em] text-champagneLight mb-2">
+                Zona / Hotel / Colonia
+              </label>
+              <input
+                id="location"
+                type="text"
+                placeholder="Ej. Zona Romántica, Versalles..."
+                class="w-full rounded-xl bg-obsidian border border-champagne/30 px-4 py-3.5 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-champagne"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="whatsappLine" class="block text-xs uppercase tracking-[0.2em] text-champagneLight mb-2">
+              Enviar reserva a
+            </label>
+            <select
+              id="whatsappLine"
+              class="w-full rounded-xl bg-obsidian border border-champagne/30 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-champagne"
+            >
+              <option value="523881064656">388 106 4656 — Solo WhatsApp</option>
+              <option value="523223273786">322 327 3786 — WhatsApp y llamadas</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="notes" class="block text-xs uppercase tracking-[0.2em] text-champagneLight mb-2">
+              Notas adicionales (opcional)
+            </label>
+            <textarea
+              id="notes"
+              rows="3"
+              placeholder="Duración deseada, preferencias o indicaciones para llegar..."
+              class="w-full rounded-xl bg-obsidian border border-champagne/30 px-4 py-3 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-champagne"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="btn-gold w-full py-4 rounded-full text-xs font-semibold uppercase tracking-[0.25em] transition cursor-pointer"
+          >
+            Enviar solicitud por WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 border-t border-champagne/15 bg-surface/50">
+    <div class="max-w-4xl mx-auto px-5 text-center">
+      <p class="text-xs uppercase tracking-[0.3em] text-champagne mb-4">Líneas directas</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div class="card-luxury rounded-2xl p-6">
+          <p class="text-xs uppercase tracking-[0.2em] text-neutral-400 mb-2">Solo WhatsApp</p>
+          <a
+            href="https://wa.me/523881064656?text=Hola%20Maharana%20Tantra%2C%20quiero%20informaci%C3%B3n%20sobre%20masajes%20a%20domicilio."
+            target="_blank"
+            rel="noopener"
+            class="font-serif text-3xl text-champagneLight hover:text-champagne transition"
+          >
+            388 106 4656
+          </a>
+        </div>
+        <div class="card-luxury rounded-2xl p-6">
+          <p class="text-xs uppercase tracking-[0.2em] text-neutral-400 mb-2">WhatsApp y Llamadas</p>
+          <div class="flex flex-col items-center gap-2">
+            <a
+              href="tel:3223273786"
+              class="font-serif text-3xl text-champagneLight hover:text-champagne transition"
+            >
+              322 327 3786
+            </a>
+            <a
+              href="https://wa.me/523223273786?text=Hola%20Maharana%20Tantra%2C%20quiero%20informaci%C3%B3n%20sobre%20masajes%20a%20domicilio."
+              target="_blank"
+              rel="noopener"
+              class="text-xs uppercase tracking-[0.2em] text-champagne border-b border-champagne/40 pb-0.5 hover:border-champagne"
+            >
+              Abrir en WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 text-center text-xs text-neutral-500 border-t border-champagne/10">
+    © <span id="year"></span> Maharana Tantra · Servicio exclusivo a domicilio
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a
+    href="https://wa.me/523881064656?text=Hola%20Maharana%20Tantra%2C%20me%20interesa%20agendar%20un%20masaje%20a%20domicilio."
+    target="_blank"
+    rel="noopener"
+    aria-label="WhatsApp Maharana Tantra"
+    class="fixed bottom-6 right-6 z-40 btn-gold px-5 py-3.5 rounded-full shadow-2xl shadow-black/70 text-xs font-semibold uppercase tracking-[0.18em] flex items-center gap-2 hover:scale-105 transition"
+  >
+    WhatsApp
+  </a>
+
+  <!-- Modal / Popup de Terapeutas -->
+  <div
+    id="therapistModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    onclick="handleBackdropClick(event)"
+  >
+    <div class="relative w-full max-w-2xl rounded-3xl border border-champagne/40 bg-[#120b0f] shadow-2xl overflow-hidden">
+      <button
+        type="button"
+        onclick="closeTherapistModal()"
+        aria-label="Cerrar ventana"
+        class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-obsidian/80 border border-champagne/40 text-champagneLight hover:bg-burgundy transition flex items-center justify-center text-lg cursor-pointer"
+      >
+        ✕
+      </button>
+
+      <!-- Contenedor de imagen(es) con object-contain para que se vean completas -->
+      <div id="modalMediaContainer" class="relative bg-[#0d0a0c] flex items-center justify-center min-h-[260px] p-4">
+        <!-- Se llena dinámicamente -->
+      </div>
+
+      <!-- Texto y botón de acción -->
+      <div class="p-6 sm:p-8 text-center border-t border-champagne/15">
+        <p id="modalSubtitle" class="text-[11px] uppercase tracking-[0.28em] text-champagne mb-2"></p>
+        <h3 id="modalTitle" class="font-serif text-3xl sm:text-4xl gold-gradient mb-3"></h3>
+        <p id="modalDesc" class="text-sm text-neutral-300 leading-relaxed max-w-lg mx-auto mb-6 font-light"></p>
+        <button
+          id="modalSelectBtn"
+          type="button"
+          class="btn-gold px-8 py-3.5 rounded-full text-xs font-semibold uppercase tracking-[0.22em] transition cursor-pointer"
+        >
+          Elegir y reservar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CONFIG = {
+      businessName: 'Maharana Tantra',
+      therapists: {
+        mujer: {
+          title: 'Terapeuta Mujer',
+          subtitle: 'Galería · Sesión individual a domicilio',
+          description:
+            'Suavidad, calidez y presencia intuitiva para una relajación profunda y envolvente en la intimidad de tu espacio.',
+          selectValue: 'Terapeuta Mujer',
+          serviceValue: 'Masaje Tantra',
+          photos: [
+            'fotos/mujer1.jpeg',
+            'fotos/mujer2.jpeg',
+            'fotos/mujer3.jpeg',
+          ],
+        },
+        hombre: {
+          title: 'Terapeuta Hombre',
+          subtitle: 'Galería · Sesión individual a domicilio',
+          description:
+            'Firmeza armónica y contención energética ideal para liberar tensión física, mental y conectar con tus sentidos.',
+          selectValue: 'Terapeuta Hombre',
+          serviceValue: 'Masaje Tantra',
+          photos: [
+            'fotos/hombre1.jpg',
+            'fotos/hombre2.jpg',
+          ],
+        },
+        cuatroManos: {
+          title: 'Experiencia 4 Manos',
+          subtitle: 'Mujer y hombre en sincronía',
+          description:
+            'Ambos terapeutas trabajando en armonía simultánea. Nuestra experiencia más intensa y envolvente.',
+          selectValue: '4 Manos (Mujer y Hombre)',
+          serviceValue: 'Experiencia 4 Manos',
+          dual: true,
+          photos: [
+            'fotos/mujer1.jpeg',
+            'fotos/hombre1.jpg',
+          ],
+        },
+      },
+    };
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    let currentPhotos = [];
+    let currentSlide = 0;
+
+    function attachSmartImage(img, src, onFailBox) {
+      let triedAlt = false;
+      img.src = src;
+      img.onerror = () => {
+        if (!triedAlt && /\.(jpe?g)$/i.test(src)) {
+          triedAlt = true;
+          img.src = src.endsWith('.jpg') ? src.replace(/\.jpg$/i, '.jpeg') : src.replace(/\.jpeg$/i, '.jpg');
+          return;
+        }
+        onFailBox();
+      };
+    }
+
+    function createFallbackBox(label) {
+      const div = document.createElement('div');
+      div.className =
+        'flex flex-col items-center justify-center text-center p-6 rounded-2xl border border-dashed border-champagne/30 bg-obsidian/70 text-champagneLight/70 min-h-[220px] w-full';
+      div.innerHTML = `<span class="text-xs uppercase tracking-[0.2em] mb-1">Foto pendiente</span><span class="text-xs text-neutral-500">${label}</span>`;
+      return div;
+    }
+
+    function renderCarousel() {
+      const container = document.getElementById('modalMediaContainer');
+      container.innerHTML = '';
+
+      if (!currentPhotos.length) return;
+
+      const wrapper = document.createElement('div');
+      wrapper.className = 'relative w-full flex items-center justify-center';
+
+      const img = document.createElement('img');
+      img.alt = 'Foto de terapeuta';
+      img.className = 'w-full max-h-[55vh] sm:max-h-[65vh] object-contain rounded-xl';
+      attachSmartImage(img, currentPhotos[currentSlide], () => {
+        wrapper.innerHTML = '';
+        wrapper.appendChild(createFallbackBox(currentPhotos[currentSlide]));
+      });
+      wrapper.appendChild(img);
+
+      if (currentPhotos.length > 1) {
+        const prevBtn = document.createElement('button');
+        prevBtn.type = 'button';
+        prevBtn.innerHTML = '‹';
+        prevBtn.className =
+          'absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-obsidian/80 border border-champagne/40 text-champagneLight text-2xl flex items-center justify-center hover:bg-burgundy transition cursor-pointer';
+        prevBtn.onclick = () => {
+          currentSlide = (currentSlide - 1 + currentPhotos.length) % currentPhotos.length;
+          renderCarousel();
+        };
+
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.innerHTML = '›';
+        nextBtn.className =
+          'absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-obsidian/80 border border-champagne/40 text-champagneLight text-2xl flex items-center justify-center hover:bg-burgundy transition cursor-pointer';
+        nextBtn.onclick = () => {
+          currentSlide = (currentSlide + 1) % currentPhotos.length;
+          renderCarousel();
+        };
+
+        const dots = document.createElement('div');
+        dots.className = 'absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-2 bg-obsidian/70 px-3 py-1.5 rounded-full';
+        currentPhotos.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = `w-2.5 h-2.5 rounded-full transition cursor-pointer ${
+            idx === currentSlide ? 'bg-champagne scale-110' : 'bg-neutral-500/70 hover:bg-champagne/60'
+          }`;
+          dot.onclick = () => {
+            currentSlide = idx;
+            renderCarousel();
+          };
+          dots.appendChild(dot);
+        });
+
+        wrapper.appendChild(prevBtn);
+        wrapper.appendChild(nextBtn);
+        wrapper.appendChild(dots);
+      }
+
+      container.appendChild(wrapper);
+    }
+
+    function renderDualPhotos(photos) {
+      const container = document.getElementById('modalMediaContainer');
+      container.innerHTML = '';
+
+      const grid = document.createElement('div');
+      grid.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3 w-full';
+
+      photos.forEach((src, i) => {
+        const slot = document.createElement('div');
+        slot.className = 'bg-obsidian/80 rounded-xl flex items-center justify-center p-2 border border-champagne/15';
+        const img = document.createElement('img');
+        img.alt = i === 0 ? 'Terapeuta Mujer' : 'Terapeuta Hombre';
+        img.className = 'w-full max-h-[45vh] sm:max-h-[55vh] object-contain rounded-lg';
+        attachSmartImage(img, src, () => {
+          slot.innerHTML = '';
+          slot.appendChild(createFallbackBox(src));
+        });
+        slot.appendChild(img);
+        grid.appendChild(slot);
+      });
+
+      container.appendChild(grid);
+    }
+
+    function openTherapistModal(key) {
+      const data = CONFIG.therapists[key];
+      if (!data) return;
+
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalSubtitle').textContent = data.subtitle;
+      document.getElementById('modalDesc').textContent = data.description;
+
+      if (data.dual) {
+        renderDualPhotos(data.photos);
+      } else {
+        currentPhotos = data.photos;
+        currentSlide = 0;
+        renderCarousel();
+      }
+
+      document.getElementById('modalSelectBtn').onclick = () => {
+        document.getElementById('therapist').value = data.selectValue;
+        document.getElementById('service').value = data.serviceValue;
+        closeTherapistModal();
+        document.getElementById('reservar').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      const modal = document.getElementById('therapistModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeTherapistModal() {
+      const modal = document.getElementById('therapistModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function handleBackdropClick(e) {
+      if (e.target.id === 'therapistModal') closeTherapistModal();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeTherapistModal();
+    });
+
+    document.getElementById('bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const service = document.getElementById('service').value;
+      const therapist = document.getElementById('therapist').value;
+      const dateTime = document.getElementById('dateTime').value.trim() || 'Por definir';
+      const location = document.getElementById('location').value.trim() || 'Por confirmar';
+      const line = document.getElementById('whatsappLine').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      let msg = `Hola *${CONFIG.businessName}*, deseo solicitar información / reservar una sesión a domicilio:\n\n`;
+      msg += `• *Experiencia:* ${service}\n`;
+      msg += `• *Terapeuta:* ${therapist}\n`;
+      msg += `• *Fecha/Hora:* ${dateTime}\n`;
+      msg += `• *Zona:* ${location}\n`;
+      if (notes) msg += `• *Notas:* ${notes}\n`;
+
+      const url = `https://wa.me/${line}?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
